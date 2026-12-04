@@ -19,6 +19,10 @@
     "country": "NO",
     "nation": "NOR"
   },
+  "Asker": {
+    "country": "NO",
+    "nation": "NOR"
+  },
   "Assen": {
     "country": "NL",
     "nation": "NED"
@@ -303,6 +307,10 @@
     "country": "NO",
     "nation": "NOR"
   },
+  "Sandnes": {
+    "country": "NO",
+    "nation": "NOR"
+  },
   "Seoul": {
     "country": "KR",
     "nation": "KOR"
@@ -370,6 +378,10 @@
   "Vejle": {
     "country": "DK",
     "nation": "DEN"
+  },
+  "Vilnius": {
+    "country": "LV",
+    "nation": "LAT"
   },
   "Väsby": {
     "country": "SE",
